@@ -1,0 +1,14 @@
+name: Probar paquetes (sin publicar)
+# Baja de Drive y valida todos los paquetes PENDIENTE sin mirar la hora. No publica nada ni cambia estados.
+on:
+  workflow_dispatch:
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar y bajar
+        env:
+          TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          PRUEBA: "1"
+        run: python3 motor/publicar.py

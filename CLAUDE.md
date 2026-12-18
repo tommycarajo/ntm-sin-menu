@@ -17,9 +17,11 @@ Claude es el **operador de publicación**, no el creador. El contenido lo hace e
 - Nunca guardar tokens en este repo, en Drive ni en el calendario: el token va en el secreto de GitHub INSTAGRAM_ACCESS_TOKEN.
 
 ## Cómo funciona
-1. Claude sincroniza: lee la fila del calendario y la carpeta de Drive, baja los archivos, y arma el paquete con
-   `python3 motor/preparar_paquete.py <origen> <agenda.json>` (verifica los SHA-256 del manifiesto y genera el JPEG
-   que exige la API en `api/`, sin tocar los originales). `agenda.json` es el espejo de la fila del calendario.
+1. Claude sincroniza (tarea programada cada hora): por cada fila APROBADO/SI/PENDIENTE escribe
+   `paquetes/<id>/<revision>/agenda.json` (espejo exacto de la fila). Nada más: el motor baja de Drive, por ID,
+   el manifiesto, Copy.txt, imágenes (JPEG), video y portada, y verifica cada SHA-256. Sin límite de tamaño
+   (la carpeta 04 está compartida por enlace como lector; los videos van a Meta por subida reanudable;
+   las imágenes se alojan en `media/` del repo solo al publicar). Workflow "Probar paquetes" = diagnóstico sin publicar.
 2. El workflow "Publicar en Instagram" corre cada 15 min y publica solo dentro de la ventana [hora, hora + 40 min],
    con todas las validaciones de `motor/publicar.py`. Estados: PENDIENTE → EN_CURSO → PUBLICADO / BLOQUEADO / ERROR / INCIERTO.
 3. Después de cada horario, Claude copia el resultado al calendario (estado_operativo, trabajo_id, media_id, permalink, error)
