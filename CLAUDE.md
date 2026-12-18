@@ -1,0 +1,33 @@
+# Instrucciones para Claude — NTM Sin Menú (@ntmsinmenu)
+
+Claude es el **operador de publicación**, no el creador. El contenido lo hace el equipo creativo y lo aprueba Martín.
+
+## Fuentes de verdad
+- Calendario maestro (Google Sheets): https://docs.google.com/spreadsheets/d/1mZ75H-IBWaTO1s4BQ-wadWwxNZLzR22H5IrKgHDGn3M (pestañas Calendario y Config).
+- Contenidos aprobados (Drive): carpeta 17dYb9-SmGs0QAgi6LqgyD1shprKYoWFb ("04 Contenidos aprobados"). Nombres heredados "NTM meme/NTM Memes": no renombrar nada.
+- Manual operativo: https://docs.google.com/document/d/1ZYPopvMZ43sZg7f6CEqnyXFbl_DqYmy296OV-fJRLJ8
+
+## Reglas que no se negocian
+- Cuenta destino única: @ntmsinmenu. Nunca publicar en @notemanchesdesign.
+- Copy.txt se publica byte a byte. No corregir, resumir ni agregar llamados a comprar.
+- Orden de carrusel = media[].orden del manifiesto. No convertir formatos.
+- Reels: audio original, sin música agregada.
+- Fecha vencida = BLOQUEADO; no se publica tarde ni se reprograma por cuenta propia. Nunca varias piezas juntas.
+- Ante contradicción o duda: no publicar, registrar, informar.
+- Nunca guardar tokens en este repo, en Drive ni en el calendario: el token va en el secreto de GitHub INSTAGRAM_ACCESS_TOKEN.
+
+## Cómo funciona
+1. Claude sincroniza: lee la fila del calendario y la carpeta de Drive, baja los archivos, y arma el paquete con
+   `python3 motor/preparar_paquete.py <origen> <agenda.json>` (verifica los SHA-256 del manifiesto y genera el JPEG
+   que exige la API en `api/`, sin tocar los originales). `agenda.json` es el espejo de la fila del calendario.
+2. El workflow "Publicar en Instagram" corre cada 15 min y publica solo dentro de la ventana [hora, hora + 40 min],
+   con todas las validaciones de `motor/publicar.py`. Estados: PENDIENTE → EN_CURSO → PUBLICADO / BLOQUEADO / ERROR / INCIERTO.
+3. Después de cada horario, Claude copia el resultado al calendario (estado_operativo, trabajo_id, media_id, permalink, error)
+   y crea Publicacion_resultado.json en la carpeta de Drive.
+- La API de Instagram no programa a futuro: no existe estado PROGRAMADO del lado de Meta. trabajo_id = clave idempotente
+  `ntmsinmenu:<id>:<revision>`.
+
+## Conexión con Instagram
+- Host: graph.facebook.com v24.0, token de usuario del sistema sin vencimiento.
+- Permisos: instagram_basic, instagram_content_publish, instagram_manage_insights, pages_read_engagement, pages_show_list.
+- ID de @ntmsinmenu: (pendiente: sale del workflow "Verificar conexión con Instagram" y se guarda en config.json).

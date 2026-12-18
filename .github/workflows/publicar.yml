@@ -1,0 +1,25 @@
+name: Publicar en Instagram (@ntmsinmenu)
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Publicar lo que corresponda
+        env:
+          TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          GIT_PUSH: "1"
+        run: |
+          git config user.name "NTM Sin Menu Publicador"
+          git config user.email "actions@users.noreply.github.com"
+          python3 motor/publicar.py
