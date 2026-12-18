@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "publish_enabled": false,
+  "approved": true,
+  "id": "NTMM-0007",
+  "revision": "r01",
+  "account_handle": null,
+  "account_id": null,
+  "programar_at": "2026-12-27T11:30:00-03:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "format": "CARRUSEL",
+  "folder_id": "1U2Enc5HypQyc5iw5baZOKDVmGc2CZGBQ",
+  "media": [
+    {
+      "orden": 1,
+      "file_id": "1BdOV1X_HJ88p98O1eObBIerwlW_CMOMU",
+      "nombre": "01.png",
+      "sha256": "2436c365f820a4afd8c5ed13cb2dbd5da741de78c5066a195587ce371884511c",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 2,
+      "file_id": "1wTypqcatlLo0ZiauHBAV990HdeA8wLDN",
+      "nombre": "02.png",
+      "sha256": "2a754c00da25179ab46bbb3d3724f44a735432a588e6723cb4ad87fed0f99cdc",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 3,
+      "file_id": "1iiRs2odaXpDl5UMCozo1Va_Bpzaf248z",
+      "nombre": "03.png",
+      "sha256": "710b3a5e605ed50dd02f4bb2914501619f03abcdad9a4889c87033504c98b727",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 4,
+      "file_id": "1OWGDTJQUzhyqyTrulqpYXVOUGcXYPfFj",
+      "nombre": "04.png",
+      "sha256": "d204560e65e954f8a99acee336d014f46bd3ca0cdeac4bb4a363cbeed213d3be",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "copy_file_id": "1O8Xzg7BqhHmB_mQA7YMe6pCZRm6Ov2VN",
+  "copy_sha256": "d93f07d5a40beeba8b649d55a18ac49e859ae37665ad5d14f4aeb5aa0c4f7c02",
+  "approved_by": "Martín",
+  "approved_at": "2026-12-17",
+  "schedule_confirmed": false,
+  "blocking_reason": "Activación global, cuenta de Instagram y horarios pendientes de configuración general."
+}

@@ -1,0 +1,22 @@
+{
+  "01.png": {
+    "archivo": "api/01.jpg",
+    "sha256": "1c8d79f88c0263a25784045057400be6092129a874a5b414aff5715c8c6047d7",
+    "origen_sha256": "2436c365f820a4afd8c5ed13cb2dbd5da741de78c5066a195587ce371884511c"
+  },
+  "02.png": {
+    "archivo": "api/02.jpg",
+    "sha256": "0ff9a4441a263144527afb4a27fe87b59f88574824439e3c784528b82dbeed4f",
+    "origen_sha256": "2a754c00da25179ab46bbb3d3724f44a735432a588e6723cb4ad87fed0f99cdc"
+  },
+  "03.png": {
+    "archivo": "api/03.jpg",
+    "sha256": "a279686b3636ad59759c45402d39de5bd4259a5df4b3208861f6f369cf98f71a",
+    "origen_sha256": "710b3a5e605ed50dd02f4bb2914501619f03abcdad9a4889c87033504c98b727"
+  },
+  "04.png": {
+    "archivo": "api/04.jpg",
+    "sha256": "f9739bf26fd6323980ff8955d19f4798710604340b0689db9a19dc6c83936baa",
+    "origen_sha256": "d204560e65e954f8a99acee336d014f46bd3ca0cdeac4bb4a363cbeed213d3be"
+  }
+}
