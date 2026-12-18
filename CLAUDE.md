@@ -29,5 +29,5 @@ Claude es el **operador de publicación**, no el creador. El contenido lo hace e
 
 ## Conexión con Instagram
 - Host: graph.facebook.com v24.0, token de usuario del sistema sin vencimiento.
-- Permisos: instagram_basic, instagram_content_publish, instagram_manage_insights, pages_read_engagement, pages_show_list.
-- ID de @ntmsinmenu: (pendiente: sale del workflow "Verificar conexión con Instagram" y se guarda en config.json).
+- Permisos: instagram_basic, instagram_content_publish, instagram_manage_comments, instagram_manage_insights (activos: perfil @ntmsinmenu con Contenido, Actividad de la comunidad y Estadísticas).
+- ID de @ntmsinmenu: 17841467326613821. App de Meta "NTM Sin Menu Publicador" (ID 1803071107434170), portfolio "Martín Tomasone", usuario del sistema "NTMSinMenuPublicador" (61597753380870).

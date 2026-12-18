@@ -1,32 +1,32 @@
 name: Verificar conexión con Instagram
-# Solo lectura: lista las cuentas de Instagram que ve el token. No publica ni muestra el token.
+# Solo lectura: confirma que el token del secreto ve a @ntmsinmenu. No publica ni muestra el token.
 on:
   workflow_dispatch:
 jobs:
   verificar:
     runs-on: ubuntu-latest
     steps:
-      - name: Cuentas visibles con el token
+      - uses: actions/checkout@v4
+      - name: Consultar la cuenta
         env:
           TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
         run: |
           if [ -z "$TOKEN" ]; then echo "Falta el secreto INSTAGRAM_ACCESS_TOKEN"; exit 1; fi
-          curl -s -G "https://graph.facebook.com/v24.0/me/accounts" \
-            --data-urlencode "fields=name,instagram_business_account{id,username,name,followers_count}" \
-            --data-urlencode "access_token=$TOKEN" > cuentas.json
+          IG_ID=$(python3 -c "import json;print(json.load(open('config.json'))['ig_id'])")
+          curl -s -G "https://graph.facebook.com/v24.0/$IG_ID" \
+            --data-urlencode "fields=id,username,name,followers_count,media_count" \
+            --data-urlencode "access_token=$TOKEN" > cuenta.json
           curl -s -G "https://graph.facebook.com/v24.0/debug_token" \
             --data-urlencode "input_token=$TOKEN" --data-urlencode "access_token=$TOKEN" > permisos.json
           python3 - <<'PY'
           import json
-          c = json.load(open("cuentas.json")); p = json.load(open("permisos.json")).get("data", {})
+          c = json.load(open("cuenta.json")); p = json.load(open("permisos.json")).get("data", {})
           if "error" in c: print("ERROR:", c["error"].get("message")); raise SystemExit(1)
-          ok = False
-          for pg in c.get("data", []):
-              ig = pg.get("instagram_business_account")
-              print("Página:", pg.get("name"), "| Instagram:", (ig or {}).get("username"), "| ID:", (ig or {}).get("id"))
-              ok = ok or (ig or {}).get("username") == "ntmsinmenu"
+          print("Usuario:", c.get("username"), "| ID:", c.get("id"), "| Nombre:", c.get("name"))
+          print("Seguidores:", c.get("followers_count"), "| Publicaciones:", c.get("media_count"))
+          print("App:", p.get("application"), "| Vence:", p.get("expires_at") or "nunca")
           print("Permisos:", ", ".join(p.get("scopes", [])))
-          print("Vence:", p.get("expires_at") or "nunca")
-          print("RESULTADO:", "@ntmsinmenu encontrada" if ok else "NO se encontró @ntmsinmenu")
+          ok = c.get("username") == "ntmsinmenu" and "instagram_content_publish" in p.get("scopes", [])
+          print("RESULTADO:", "OK: token válido para @ntmsinmenu con permiso de publicar" if ok else "NO VÁLIDO")
           raise SystemExit(0 if ok else 1)
           PY
