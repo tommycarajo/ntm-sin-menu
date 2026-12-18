@@ -124,6 +124,30 @@ def es_mp4_o_mov(ruta):
 
 
 # ---------- validación ----------
+def normalizar(man):
+    """Acepta los dos formatos de manifiesto del equipo creativo (Publicacion.json y manifest.json)."""
+    m = dict(man)
+    m["format"] = man.get("format") or man.get("formato")
+    m["folder_id"] = man.get("folder_id") or man.get("carpeta_id")
+    if "approved" not in man:
+        m["approved"] = str(man.get("aprobado", "")).upper() == "SI" and \
+            str(man.get("estado_creativo", "APROBADO")).upper() == "APROBADO"
+    if not man.get("account_handle") and man.get("cuenta"):
+        m["account_handle"] = man["cuenta"]
+    cp = man.get("copy")
+    if isinstance(cp, dict):
+        m.setdefault("copy_file_id", cp.get("file_id")); m.setdefault("copy_sha256", cp.get("sha256"))
+    media = []
+    for it in man.get("media", []):
+        it = dict(it); it.setdefault("nombre", it.get("archivo")); media.append(it)
+    m["media"] = media
+    cov = man.get("cover") or man.get("portada")
+    if isinstance(cov, dict):
+        m.setdefault("cover_file_id", cov.get("file_id")); m.setdefault("cover_sha256", cov.get("sha256"))
+        m.setdefault("cover_nombre", cov.get("archivo") or cov.get("nombre"))
+    return m
+
+
 def validar_metadatos(ag, man, ig_id):
     p = []
     pares = (("id", "id"), ("revision", "revision"), ("formato", "format"), ("programar_at", "programar_at"), ("carpeta_id", "folder_id"))
@@ -320,7 +344,7 @@ def main():
             d = os.path.join(TMP, ag["id"]); os.makedirs(d, exist_ok=True)
             man_ruta = bajar_drive(ag["manifiesto_id"], os.path.join(d, "Publicacion.json"))
             try:
-                man = json.load(open(man_ruta, encoding="utf-8"))
+                man = normalizar(json.load(open(man_ruta, encoding="utf-8")))
             except Exception:
                 raise Bloqueo("Publicacion.json no es un JSON válido")
             problemas = validar_metadatos(ag, man, ig_id)
