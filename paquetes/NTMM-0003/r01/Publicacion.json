@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "publish_enabled": false,
+  "approved": true,
+  "id": "NTMM-0003",
+  "revision": "r01",
+  "account_handle": null,
+  "account_id": null,
+  "programar_at": "2026-12-23T22:30:00-03:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "format": "CARRUSEL",
+  "folder_id": "1L4SXm9krqbmf08RVcZ0M60SzoaBvEe_G",
+  "media": [
+    {
+      "orden": 1,
+      "file_id": "1fwuNQyxVPQ7jhXvSmG1oTGUdujweNqPT",
+      "nombre": "01.png",
+      "sha256": "f9ae4e09c254687c2d8b9d64808ccb43bb5e2d6200b2dd353db0121e7e0a9118",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 2,
+      "file_id": "1C1bf63_b33lLcUchf5lAkcsanCEc_OK4",
+      "nombre": "02.png",
+      "sha256": "b8f36a30d5cfe64a159a11e07d118359f701255c06095097401140451f438462",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 3,
+      "file_id": "1FIeuWTPW3hxX5-Ow527w5FpfFBJ9bl18",
+      "nombre": "03.png",
+      "sha256": "40f05df617302ad41dcdd7616f66c55d611af0ad402befe752dd882d15fd3b0e",
+      "width": 1122,
+      "height": 1402
+    },
+    {
+      "orden": 4,
+      "file_id": "1ELI5G6R4FHcyDZHM5BDV6PrLUnWLpWus",
+      "nombre": "04.png",
+      "sha256": "be4f6fb625850d10b4cb39777e1eebe0dfdd831f294f431e6b4da7aaf3d39cf4",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "copy_file_id": "1HjasdwjxVPv9EGEs6jkKhdXxJHdUBeNR",
+  "copy_sha256": "4a2b71367dd19cdc1df18404a2ee6daee10fa1980adf04e6a20b62da8168e754",
+  "approved_by": "Martín",
+  "approved_at": "2026-12-17",
+  "schedule_confirmed": false,
+  "blocking_reason": "Fecha propuesta y cuenta de Instagram pendientes de confirmación. No publicar."
+}
