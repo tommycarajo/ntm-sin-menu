@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "publish_enabled": false,
+  "approved": true,
+  "id": "NTMM-0001",
+  "revision": "r01",
+  "account_handle": null,
+  "account_id": null,
+  "programar_at": "2026-12-21T11:30:00-03:00",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "format": "POST",
+  "folder_id": "1EWjgUFBSApjDykI6mBONPOsZGHsLQwZ9",
+  "media": [
+    {
+      "orden": 1,
+      "file_id": "10xrEGNb0HKJYNFiXVL4tqllf-xtfqIvy",
+      "nombre": "01.png",
+      "sha256": "c866e467e96da783f6e42860ca2c4c64f6a45bb06981819294c03bbba2f33b3f",
+      "width": 1122,
+      "height": 1402
+    }
+  ],
+  "copy_file_id": "1NLPAwGTlkABFefaKJqi3YCok902AjnuK",
+  "copy_sha256": "658690d8a278133170c5108dc1c9ce70ab7084e557fd46bc6c5e6f0106c4da54",
+  "approved_by": "Martín",
+  "approved_at": "2026-12-16",
+  "schedule_confirmed": false,
+  "blocking_reason": "Fecha propuesta pendiente de confirmación y cuenta de Instagram pendiente de verificación. No publicar."
+}
