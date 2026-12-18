@@ -4,7 +4,7 @@
   "formato": "POST",
   "estado_creativo": "APROBADO",
   "aprobado": "SI",
-  "revision": "r01",
+  "revision": "r02",
   "carpeta_id": "1EWjgUFBSApjDykI6mBONPOsZGHsLQwZ9",
   "manifiesto_id": "1twKG0NxhzxvRapZIPjeZ-BJKaN-Ch8EG",
   "estado_operativo": "PENDIENTE",
@@ -12,5 +12,5 @@
   "media_id": null,
   "permalink": null,
   "error": null,
-  "sincronizado": "2026-12-18T18:35:00-03:00"
+  "sincronizado": "2026-12-18T18:55:00-03:00"
 }
