@@ -1,10 +1,10 @@
 {
   "id": "NTMM-0032",
-  "programar_at": "2026-12-26T22:30:00-03:00",
+  "programar_at": "2026-12-28T15:30:00-03:00",
   "formato": "CARRUSEL",
   "estado_creativo": "APROBADO",
   "aprobado": "SI",
-  "revision": "r04",
+  "revision": "r05",
   "carpeta_id": "1QcrhFHAqHci0OvPeIlZSIcxCBVKgUNWM",
   "manifiesto_id": "1QHxnozv2DOMPx063diS5Do-YT1vztxZN",
   "estado_operativo": "PENDIENTE",
@@ -12,5 +12,5 @@
   "media_id": null,
   "permalink": null,
   "error": null,
-  "sincronizado": "2026-12-18T18:55:00-03:00"
+  "sincronizado": "2026-12-18T19:40:00-03:00"
 }
