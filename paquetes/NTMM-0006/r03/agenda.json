@@ -7,10 +7,10 @@
   "revision": "r03",
   "carpeta_id": "1N-XueGFAkXvzfFTBci8FROoWobtDn0Ay",
   "manifiesto_id": "1wOaHHZJ9duIPrGxvbSNJPvaUiivni46g",
-  "estado_operativo": "PENDIENTE",
+  "estado_operativo": "BLOQUEADO",
   "trabajo_id": null,
   "media_id": null,
   "permalink": null,
-  "error": null,
-  "sincronizado": "2026-12-18T18:55:00-03:00"
+  "error": "Contradicción: el calendario marca PUBLICADO (sin media_id ni permalink) pero el motor nunca la publicó. No se publica hasta aclarar: verificar el perfil; si no está publicada, reprogramar en el calendario (PENDIENTE con nueva programar_at o revisión).",
+  "sincronizado": "2026-12-18T21:42:00-03:00"
 }
