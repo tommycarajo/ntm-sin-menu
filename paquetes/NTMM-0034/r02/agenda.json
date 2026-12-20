@@ -7,10 +7,10 @@
   "revision": "r02",
   "carpeta_id": "1flwdbJjGLciEC8G57Rx3GogcgP8qgJoe",
   "manifiesto_id": "1EMzYyGProc5GxFr73EUYKxFpfZld77GN",
-  "estado_operativo": "PENDIENTE",
+  "estado_operativo": "BLOQUEADO",
   "trabajo_id": null,
   "media_id": null,
   "permalink": null,
-  "error": null,
+  "error": "Drive no entregó el archivo 1EMzYyGProc5GxFr73EUYKxFpfZld77GN (¿la carpeta dejó de estar compartida por enlace?)",
   "sincronizado": "2026-12-19T22:00:00-03:00"
 }
