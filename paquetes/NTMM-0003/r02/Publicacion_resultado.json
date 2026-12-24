@@ -1,0 +1,13 @@
+{
+  "id": "NTMM-0003",
+  "revision": "r02",
+  "cuenta": "@ntmsinmenu",
+  "fecha_programada": "2026-12-23T22:30:00-03:00",
+  "fecha_publicada": null,
+  "formato": "CARRUSEL",
+  "trabajo_id": null,
+  "media_id": null,
+  "permalink": null,
+  "resultado": "BLOQUEADO",
+  "error": "revision distinto entre calendario (r02) y manifiesto (r03); programar_at distinto entre calendario (2026-12-23T22:30:00-03:00) y manifiesto (2026-12-26T20:30:00-03:00)"
+}
