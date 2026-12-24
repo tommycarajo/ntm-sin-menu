@@ -7,10 +7,10 @@
   "revision": "r02",
   "carpeta_id": "1rurMJBqWithnP2oF1p6MZGs1E5k3TFz7",
   "manifiesto_id": "1E3tyHro7cAsBDD1-mZOKQkq0sp3yFqCK",
-  "estado_operativo": "PENDIENTE",
+  "estado_operativo": "BLOQUEADO",
   "trabajo_id": null,
   "media_id": null,
   "permalink": null,
-  "error": null,
+  "error": "Fecha vencida: necesita una nueva fecha en el calendario.",
   "sincronizado": "2026-12-18T18:55:00-03:00"
 }
