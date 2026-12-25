@@ -4,7 +4,7 @@
   "formato": "REEL",
   "estado_creativo": "APROBADO",
   "aprobado": "SI",
-  "revision": "r02",
+  "revision": "r03",
   "carpeta_id": "10-ca2nKwpnmQme_yUtbUVuCdLklD-2NF",
   "manifiesto_id": "1tv46k_RQp_-H0PjIzIkHgFfqjvr2fnE-",
   "estado_operativo": "PENDIENTE",
@@ -12,5 +12,5 @@
   "media_id": null,
   "permalink": null,
   "error": null,
-  "sincronizado": "2026-12-18T18:55:00-03:00"
+  "sincronizado": "2026-12-25T12:40:00-03:00"
 }
