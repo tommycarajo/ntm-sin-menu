@@ -1,0 +1,13 @@
+{
+  "id": "NTMM-0032",
+  "revision": "r05",
+  "cuenta": "@ntmsinmenu",
+  "fecha_programada": "2026-12-28T15:30:00-03:00",
+  "fecha_publicada": null,
+  "formato": "CARRUSEL",
+  "trabajo_id": null,
+  "media_id": null,
+  "permalink": null,
+  "resultado": "BLOQUEADO",
+  "error": "Fecha vencida: necesita una nueva fecha en el calendario."
+}
