@@ -1,0 +1,13 @@
+{
+  "id": "NTMM-0013",
+  "revision": "r01",
+  "cuenta": "@ntmsinmenu",
+  "fecha_programada": "2027-01-02T11:30:00-03:00",
+  "fecha_publicada": null,
+  "formato": "REEL",
+  "trabajo_id": null,
+  "media_id": null,
+  "permalink": null,
+  "resultado": "BLOQUEADO",
+  "error": "Fecha vencida: necesita una nueva fecha en el calendario."
+}
